@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crust & Co | Beachfront Cafe & Bakery</title>
+    <meta name="description" content="Crust & Co is a premium beachfront cafe and bakery located in Neelankarai, Chennai. Enjoy artisan pizzas, signature buns, and a breezy beach vibe.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Crust & Co.</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#location">Find Us</a>
+            </div>
+            <button class="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <h1 class="hero-title">Crust & Co</h1>
+            <p class="hero-tagline">Where the ocean meets your plate.</p>
+            <div class="hero-cta">
+                <a href="#reservation" class="btn btn-primary">Book a Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <img src="images/about-cafe.png" alt="Inside Crust & Co Cafe" class="about-image">
+                    <div class="experience-badge">
+                        <span class="badge-number">4.3★</span>
+                        <span class="badge-text">Highly Rated</span>
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <h2 class="section-title">Breezy Beachfront Bliss</h2>
+                    <p>Welcome to Crust & Co, Neelankarai's favorite beachfront escape. We believe in the magic of simple, honest ingredients paired with the calming rhythm of the ocean waves.</p>
+                    <p>Famous for our buttery soft signature buns, artisan pizzas, and creamy pasta, our menu is crafted to elevate your casual hangouts. Whether you're here for a golden hour coffee or a lively dinner with live music, you'll find your perfect spot by the sea.</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="4.3">0</h3>
+                            <p>Average Rating</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="500">0</h3><span>+</span>
+                            <p>Happy Reviews</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="3">0</h3>
+                            <p>Locations in Chennai</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu" class="menu section bg-light">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Our Signatures</h2>
+                <p>Taste the ocean breeze in every bite. Here are some of our most loved creations.</p>
+            </div>
+            
+            <div class="menu-filters reveal-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pizza">Pizzas</button>
+                <button class="filter-btn" data-filter="pasta">Pasta</button>
+                <button class="filter-btn" data-filter="buns">Signature Buns</button>
+                <button class="filter-btn" data-filter="beverage">Beverages</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+                <button class="filter-btn" data-filter="mains">Mains</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Pizza -->
+                <div class="menu-card reveal-up" data-category="pizza">
+                    <div class="menu-img-container">
+                        <img src="images/food-pizza.png" alt="Artisan Pizza">
+                        <div class="menu-price">₹450</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Peri-Peri Paneer Pizza</h3>
+                        <p>Wood-fired crust topped with spicy peri-peri paneer, mozzarella, and fresh basil.</p>
+                    </div>
+                </div>
+                <!-- Pasta -->
+                <div class="menu-card reveal-up" data-category="pasta" style="transition-delay: 0.1s">
+                    <div class="menu-img-container">
+                        <img src="images/food-pasta.png" alt="Penne Pink Sauce">
+                        <div class="menu-price">₹380</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Penne in Pink Sauce</h3>
+                        <p>Perfectly al dente penne tossed in our signature creamy tomato and herb sauce.</p>
+                    </div>
+                </div>
+                <!-- Buns -->
+                <div class="menu-card reveal-up" data-category="buns" style="transition-delay: 0.2s">
+                    <div class="menu-img-container">
+                        <img src="images/food-buns.png" alt="Nutella Hazelnut Bun">
+                        <div class="menu-price">₹180</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Nutella Hazelnut Bun</h3>
+                        <p>Our famous buttery soft buns oozing with rich Nutella and toasted hazelnuts.</p>
+                    </div>
+                </div>
+                <!-- Beverage -->
+                <div class="menu-card reveal-up" data-category="beverage">
+                    <div class="menu-img-container">
+                        <img src="images/food-beverage.png" alt="Tropical Mocktail">
+                        <div class="menu-price">₹220</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Sunset Mocktail</h3>
+                        <p>A refreshing blend of passionfruit, mint, and citrus—perfect for the beach.</p>
+                    </div>
+                </div>
+                <!-- Mac & Cheese (Unsplash fallback) -->
+                <div class="menu-card reveal-up" data-category="pasta" style="transition-delay: 0.1s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?q=80&w=600&auto=format&fit=crop" alt="Mac and Cheese">
+                        <div class="menu-price">₹350</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Baked Mac & Cheese</h3>
+                        <p>Gooey, triple-cheese macaroni baked to golden perfection in a cast iron skillet.</p>
+                    </div>
+                </div>
+                <!-- Dessert (Unsplash fallback) -->
+                <div class="menu-card reveal-up" data-category="buns" style="transition-delay: 0.2s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=600&auto=format&fit=crop" alt="Biscoff Bun">
+                        <div class="menu-price">₹190</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Lotus Biscoff Bun</h3>
+                        <p>Warm, pillowy bun layered with crunchy Lotus Biscoff spread and cookie crumbles.</p>
+                    </div>
+                </div>
+                <!-- Chicken Stroganoff -->
+                <div class="menu-card reveal-up" data-category="mains">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=600&auto=format&fit=crop" alt="Chicken Stroganoff">
+                        <div class="menu-price">₹420</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Stroganoff</h3>
+                        <p>Tender chicken in a rich, creamy mushroom sauce served with herb rice.</p>
+                    </div>
+                </div>
+                <!-- Chicken Shakshuka -->
+                <div class="menu-card reveal-up" data-category="mains" style="transition-delay: 0.1s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1590412200988-a436970781fa?q=80&w=600&auto=format&fit=crop" alt="Chicken Shakshuka">
+                        <div class="menu-price">₹350</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Shakshuka</h3>
+                        <p>Eggs poached in a hearty, spiced tomato and pepper sauce with minced chicken.</p>
+                    </div>
+                </div>
+                <!-- Mozzarella Sticks -->
+                <div class="menu-card reveal-up" data-category="snacks" style="transition-delay: 0.2s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?q=80&w=600&auto=format&fit=crop" alt="Mozzarella Sticks">
+                        <div class="menu-price">₹280</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Mozzarella Sticks</h3>
+                        <p>Crispy golden-fried mozzarella served with a tangy marinara dipping sauce.</p>
+                    </div>
+                </div>
+                <!-- Cappuccino -->
+                <div class="menu-card reveal-up" data-category="beverage">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=600&auto=format&fit=crop" alt="Cappuccino">
+                        <div class="menu-price">₹180</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Classic Cappuccino</h3>
+                        <p>Rich espresso blended with perfectly steamed milk and a deep layer of foam.</p>
+                    </div>
+                </div>
+                <!-- Chicken Salami Pizza -->
+                <div class="menu-card reveal-up" data-category="pizza" style="transition-delay: 0.1s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop" alt="Chicken Salami Pizza">
+                        <div class="menu-price">₹480</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Chicken Salami Pizza</h3>
+                        <p>Smoky chicken salami slices, jalapeños, and gooey mozzarella on a thin crust.</p>
+                    </div>
+                </div>
+                <!-- Iced Mocha -->
+                <div class="menu-card reveal-up" data-category="beverage" style="transition-delay: 0.2s">
+                    <div class="menu-img-container">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=600&auto=format&fit=crop" alt="Iced Mocha">
+                        <div class="menu-price">₹250</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Iced Mocha</h3>
+                        <p>Chilled espresso and rich chocolate poured over ice, topped with whipped cream.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="https://www.swiggy.com/dineout/restaurant/crust-and-co-neelankarai-chennai-1647982" target="_blank" rel="noopener" class="btn btn-outline">
+                    <i class="fas fa-external-link-alt"></i> View Full Menu on Swiggy
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">The Vibe</h2>
+                <p>Catch a glimpse of the Crust & Co experience.</p>
+            </div>
+            
+            <div class="gallery-slider-wrapper reveal-up">
+                <button class="slider-arrow slider-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+                <div class="gallery-slider">
+                    <!-- 12 gallery slides -->
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop" alt="Outdoor Seating">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Latte art coffee">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Modern cafe interior">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Beach golden hour">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1473115209096-e0375dd6b3b3?q=80&w=800&auto=format&fit=crop" alt="String lights evening">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=800&auto=format&fit=crop" alt="Elegant cafe setup">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800&auto=format&fit=crop" alt="Pizza fresh from oven">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop" alt="Fresh salad plating">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1506477331477-33d5d8b3dc85?q=80&w=800&auto=format&fit=crop" alt="Beach sunset panoramic">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=800&auto=format&fit=crop" alt="Cocktails at bar">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=800&auto=format&fit=crop" alt="Cafe balcony sea view">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800&auto=format&fit=crop" alt="Dessert plate close-up">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+                <button class="slider-arrow slider-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials section bg-dark">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-light">What They Say</h2>
+                <p class="text-light-muted">Don't just take our word for it.</p>
+            </div>
+            
+            <div class="testimonial-carousel reveal-up">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Absolutely love the beach vibe here! The Nutella buns are out of this world and the penne pasta was super creamy. Perfect spot for evening hangouts."</p>
+                    <div class="reviewer">
+                        <h4>Sneha R.</h4>
+                        <span>Local Guide</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"A hidden gem in Neelankarai. The outdoor seating with the sea breeze is amazing. Food is slightly pricey but totally worth the aesthetic and taste."</p>
+                    <div class="reviewer">
+                        <h4>Karthik V.</h4>
+                        <span>Food Blogger</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Great pizzas and live music on the weekends. The ambiance is beautifully lit up at night. One of my favorite cafes in Chennai."</p>
+                    <div class="reviewer">
+                        <h4>Priya S.</h4>
+                        <span>Regular Customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation section bg-light">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Reserve a Table</h2>
+                <p>Book your spot by the beach for a memorable experience.</p>
+            </div>
+            
+            <div class="reservation-form-container reveal-up">
+                <form id="whatsapp-form" class="reservation-form">
+                    <div class="form-group">
+                        <input type="text" id="res-name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group" style="display: flex; gap: 15px;">
+                        <input type="date" id="res-date" required style="flex: 1;">
+                        <input type="time" id="res-time" required style="flex: 1;">
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="res-guests" placeholder="Number of Guests" min="1" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Book via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="location section">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-info reveal-left">
+                    <h2 class="section-title">Find Us Here</h2>
+                    <p>Located steps away from Neelankarai beach. Drop by for good food and great times.</p>
+                    
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Plot No 1, 27, Beach Road, Neelankarai, Chennai, Tamil Nadu</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Sunday<br>11:00 AM – 11:00 PM</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-car"></i>
+                            <div>
+                                <h4>Amenities</h4>
+                                <p>Free Parking available | Dine-in & Takeaway</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <h4 class="mt-4 mb-2">Other Branches:</h4>
+                    <div class="branch-tags">
+                        <span class="tag">Velachery</span>
+                        <span class="tag">Palladium Mall</span>
+                    </div>
+                </div>
+                <div class="location-map reveal-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.308253130282!2d80.25916697411985!3d12.952110787361427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d67dfb75523%3A0x8d6ebc98b98087aa!2sCrust%20%26%20Co!5e0!3m2!1sen!2sin!4v1709820000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Crust & Co.</h2>
+                    <p>Where the ocean meets your plate. A premium beachfront cafe experience in Chennai.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fas fa-utensils"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for exclusive offers and events.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault()">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Crust & Co. All rights reserved. Designed with <i class="fas fa-heart" style="color: #E8734A"></i> for beach lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+919876543210" class="floating-call-btn" aria-label="Call Us">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
